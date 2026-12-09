@@ -2,7 +2,7 @@
 
 A React + Django app that compares three truck routes by forecast weather at the time the truck reaches each checkpoint, and recommends the safest one.
 
-**Live:** https://truck-routing.kyrostat.com
+**Live:** https://truck-routing.13-140-148-105.sslip.io
 
 ## What it does
 
